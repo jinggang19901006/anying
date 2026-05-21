@@ -326,7 +326,7 @@ class _ProfileInfoScreenState extends State<ProfileInfoScreen> {
                   TextFormField(
                     controller: _codeController,
                     decoration: InputDecoration(
-                      labelText: '验证码（旧用户初始化密码可用）',
+                      labelText: '验证码',
                       filled: true,
                       fillColor: const Color(0xFFF5F7FA),
                       border: OutlineInputBorder(borderRadius: BorderRadius.circular(14), borderSide: BorderSide.none),
